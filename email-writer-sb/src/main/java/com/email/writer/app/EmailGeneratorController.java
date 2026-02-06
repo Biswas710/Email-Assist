@@ -20,4 +20,10 @@ public class EmailGeneratorController {
     public Mono<String> generateEmail(@RequestBody EmailRequest emailRequest) {
         return emailGeneratorService.generateEmailReply(emailRequest);
     }
+    @GetMapping("/health")
+    public String health() {
+        return "Email Assist backend is live 🚀";
+    }
+
+
 }
